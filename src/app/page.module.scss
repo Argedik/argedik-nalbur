@@ -1,0 +1,27 @@
+.page {
+  position: relative;
+  min-height: 100vh;
+  background: var(--bg-primary);
+  padding-bottom: 120px;
+}
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 10% 20%, rgba(201, 120, 65, 0.25), transparent 55%),
+    radial-gradient(circle at 90% 10%, rgba(22, 36, 47, 0.2), transparent 45%),
+    linear-gradient(180deg, rgba(246, 242, 236, 0.9), rgba(236, 229, 220, 0.6));
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.main {
+  position: relative;
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}

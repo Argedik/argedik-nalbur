@@ -1,0 +1,101 @@
+.siteHeader {
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  margin: 0 auto 32px;
+  border-radius: 0 0 var(--radius-xl) var(--radius-xl);
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(31, 27, 22, 0.1);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.08);
+  padding: 22px clamp(20px, 4vw, 60px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  z-index: 20;
+  transition: transform 0.35s ease, background 0.35s ease, opacity 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.siteHeaderCollapsed {
+  transform: scale(0.96) translateY(-4px);
+  opacity: 0.92;
+  background: rgba(255, 255, 255, 0.75);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(26px);
+}
+
+.branding {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  line-height: 1.1;
+}
+
+.branding span {
+  text-transform: uppercase;
+  letter-spacing: 0.35em;
+  font-size: 11px;
+  color: var(--accent-fern);
+}
+
+.branding strong {
+  font-size: 20px;
+  color: var(--accent-ink);
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.nav a {
+  color: var(--ink-muted);
+  padding-bottom: 6px;
+  border-bottom: 1px solid transparent;
+  transition: border 0.2s ease, color 0.2s ease;
+}
+
+.nav a:hover {
+  border-color: var(--accent-clay);
+  color: var(--accent-ink);
+}
+
+.headerCta {
+  background: var(--accent-ink);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  border: 1px solid transparent;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.headerCta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(22, 36, 47, 0.25);
+}
+
+@media (max-width: 768px) {
+  .siteHeader {
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px 20px;
+    border-radius: 0 0 var(--radius-md) var(--radius-md);
+  }
+
+  .nav ul {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 12px;
+  }
+}

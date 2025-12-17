@@ -1,0 +1,71 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.eyebrow {
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 12px;
+  color: var(--accent-fern);
+  margin-bottom: 12px;
+}
+
+.section h2 {
+  font-family: var(--font-playfair), "Playfair Display", serif;
+  font-size: clamp(28px, 4vw, 40px);
+}
+
+.section p {
+  color: var(--ink-muted);
+  max-width: 640px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  padding: 32px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--stroke-soft);
+  color: white;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card span {
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.2em;
+}
+
+.card h3 {
+  font-size: 20px;
+}
+
+.card p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.terra {
+  background: linear-gradient(135deg, #c97841, #a45c26);
+}
+
+.deep {
+  background: linear-gradient(135deg, #16242f, #34506b);
+}
+
+.sage {
+  background: linear-gradient(135deg, #567463, #8ba99a);
+}

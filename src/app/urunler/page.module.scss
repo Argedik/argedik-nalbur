@@ -1,0 +1,179 @@
+.page {
+  position: relative;
+  min-height: 100vh;
+  padding-bottom: 120px;
+}
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(86, 116, 99, 0.18), transparent 55%),
+    radial-gradient(circle at 90% 10%, rgba(22, 36, 47, 0.2), transparent 45%),
+    linear-gradient(180deg, rgba(246, 242, 236, 0.9), rgba(236, 229, 220, 0.6));
+  pointer-events: none;
+}
+
+.main {
+  position: relative;
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  padding: 48px;
+  border-radius: 32px;
+  background: var(--surface);
+  border: 1px solid var(--stroke-soft);
+  box-shadow: var(--glow);
+}
+
+.eyebrow {
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 12px;
+  color: var(--accent-fern);
+  margin-bottom: 12px;
+}
+
+.hero h1 {
+  font-family: var(--font-playfair), "Playfair Display", serif;
+  font-size: clamp(34px, 4vw, 52px);
+  margin-bottom: 12px;
+}
+
+.heroBadge {
+  align-self: center;
+  justify-self: flex-end;
+  text-align: center;
+  border-radius: 24px;
+  padding: 32px;
+  background: linear-gradient(120deg, rgba(22, 36, 47, 0.95), rgba(86, 116, 99, 0.85));
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.heroBadge span {
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  font-size: 11px;
+}
+
+.heroBadge strong {
+  font-size: 40px;
+}
+
+.filterRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.filterChip {
+  border-radius: 999px;
+  border: 1px solid rgba(22, 36, 47, 0.3);
+  padding: 10px 20px;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.filterChipActive {
+  background: var(--accent-ink);
+  color: white;
+  border-color: var(--accent-ink);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  border-radius: 28px;
+  overflow: hidden;
+  border: 1px solid var(--stroke-soft);
+  display: flex;
+  flex-direction: column;
+  min-height: 360px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px) rotate3d(1, 0, 0, 2deg);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+}
+
+.cardImage {
+  height: 160px;
+  background-size: cover;
+  background-position: center;
+}
+
+.cardBody {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--ink-muted);
+}
+
+.cardHeader small {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(22, 36, 47, 0.1);
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.meta strong {
+  font-size: 18px;
+}
+
+.meta span {
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tags span {
+  border-radius: 999px;
+  padding: 6px 12px;
+  background: rgba(22, 36, 47, 0.08);
+  font-size: 12px;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 32px;
+  }
+}
